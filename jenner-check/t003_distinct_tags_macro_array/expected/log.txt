@@ -1,0 +1,25 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option VALIDVARNAME changed to UPCASE.
+NOTE: Library SD1 assigned path=./input.
+NOTE: DATA sd1.have
+
+NOTE: Processing inline DATALINES (13 lines)
+
+NOTE: Read 13 rows from DATALINES.
+NOTE: Wrote sd1.have (13 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable _TG1 = A1
+NOTE: Macro variable _TG2 = A2
+NOTE: Macro variable _TG3 = B2
+NOTE: Macro variable _TG4 = C3
+NOTE: Macro variable _TG5 = C4
+NOTE: Macro variable _TG6 = D4
+NOTE: Macro variable _TG7 = A4
+NOTE: PROC SQL statement used.
+SQLOBS=7
+_TG3=B2
+_TGN=7
