@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_distinct_tags_macro_array",
+  "source_file": "utl-make-new-column-with-the-previous-version-of-a-row-wps-hash-lag-and-r-code.sas",
+  "source_blob_sha": "aa6bb56f7126e8ebb4b77e9eb96a751589bf5908",
+  "source_commit": "e34de347080c213646ac8fe9ef3bef1e8e1350cb",
+  "notes": "Extracts the PROC SQL SELECT DISTINCT TAGS INTO :_tg1- macro-variable-array step from the file's later 'do_over' section (the %do_over macro itself is undistributed and not in this repo, so it is not included); sample HAVE data is the repo's own 13-row DATALINES block; libname retargeted from d:/sd1 to ./input."
+}

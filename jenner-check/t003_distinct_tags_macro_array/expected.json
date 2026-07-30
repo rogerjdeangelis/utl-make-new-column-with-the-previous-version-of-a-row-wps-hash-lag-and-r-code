@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-07-30T22:56:00Z",
+  "_captured_run_id": "r_d19d8e4c694b49fdb66a1c9c85e8d8eb",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote sd1.have (13 rows, 2 columns).",
+    "NOTE: Macro variable _TG3 = B2",
+    "NOTE: Macro variable _TG7 = A4",
+    "SQLOBS=7",
+    "_TGN=7"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
